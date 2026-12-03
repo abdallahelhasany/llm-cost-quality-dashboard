@@ -5,11 +5,11 @@
     @endforeach
     @foreach ($chart['segments'] as $s)
         @if (str_contains($s, ' '))
-            <polyline points="{{ $s }}" fill="none" stroke="#66A3BF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <polyline points="{{ $s }}" fill="none" stroke="#8FC8BC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
         @endif
     @endforeach
     @foreach ($chart['dots'] as $d)
-        <circle cx="{{ $d['x'] }}" cy="{{ $d['y'] }}" r="3.5" fill="#3368A0"><title>{{ $d['label'] }}: {{ number_format($d['value'], 1) }}%</title></circle>
+        <circle cx="{{ $d['x'] }}" cy="{{ $d['y'] }}" r="3.5" fill="#7FBBB0"><title>{{ $d['label'] }}: {{ number_format($d['value'], 1) }}%</title></circle>
     @endforeach
     @foreach ($chart['xlabels'] as $l)
         <text x="{{ $l['x'] }}" y="{{ $chart['height'] - 8 }}" text-anchor="middle">{{ $l['label'] }}</text>

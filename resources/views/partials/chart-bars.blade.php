@@ -4,7 +4,7 @@
         <text x="46" y="{{ $t['y'] + 4 }}" text-anchor="end">{{ $t['label'] }}</text>
     @endforeach
     @foreach ($chart['bars'] as $b)
-        <rect x="{{ $b['x'] }}" y="{{ $b['y'] }}" width="{{ $b['w'] }}" height="{{ max($b['h'], $b['value'] > 0 ? 1 : 0) }}" rx="2" fill="#3368A0"><title>{{ $b['label'] }}: ${{ number_format($b['value'], 4) }}</title></rect>
+        <rect x="{{ $b['x'] }}" y="{{ $b['y'] }}" width="{{ $b['w'] }}" height="{{ max($b['h'], $b['value'] > 0 ? 1 : 0) }}" rx="2" fill="#7FBBB0"><title>{{ $b['label'] }}: ${{ number_format($b['value'], 4) }}</title></rect>
     @endforeach
     @foreach ($chart['xlabels'] as $l)
         <text x="{{ $l['x'] }}" y="{{ $chart['height'] - 8 }}" text-anchor="middle">{{ $l['label'] }}</text>
