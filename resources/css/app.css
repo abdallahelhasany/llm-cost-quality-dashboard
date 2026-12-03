@@ -137,3 +137,19 @@ input:focus, select:focus, textarea:focus, .btn:focus-visible, a:focus-visible {
 .error-page { text-align: center; padding: 80px 0; }
 .error-page .code { font-size: 64px; font-weight: 600; color: var(--sky); letter-spacing: -0.02em; }
 .inline { display: inline; }
+
+/* Mobile (phone widths): no sideways page scroll, nav wraps, tables scroll in place */
+@media (max-width: 640px) {
+    html, body { overflow-x: hidden; }
+    .topbar-inner { height: auto; flex-wrap: wrap; gap: 8px 16px; padding: 10px 16px; }
+    .nav { flex-wrap: wrap; gap: 2px 4px; }
+    .nav a { padding: 8px 10px; min-height: 40px; box-sizing: border-box; }
+    .who { margin-left: 0; }
+    .page { padding: 24px 16px 40px; }
+    .table-wrap { margin: 0; }
+    table { display: block; overflow-x: auto; }
+    td, th, code { overflow-wrap: anywhere; }
+    .form-row { flex-wrap: wrap; }
+    .kv { grid-template-columns: 1fr; }
+    .btn, button { min-height: 40px; }
+}
