@@ -147,8 +147,6 @@ input:focus, select:focus, textarea:focus, .btn:focus-visible, a:focus-visible {
     .who { margin-left: 0; }
     .page { padding: 24px 16px 40px; }
     .table-wrap { margin: 0; }
-    table { display: block; overflow-x: auto; }
-    td, th, code { overflow-wrap: anywhere; }
     .form-row { flex-wrap: wrap; }
     .kv { grid-template-columns: 1fr; }
     .btn, button { min-height: 40px; }
